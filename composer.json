@@ -1,0 +1,16 @@
+{
+    "name": "nadia/ecoride.v2",
+    "description": "site de covoiturage",
+    "autoload": {
+        "psr-4": {
+            "Nadia\\EcorideV2\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nadia",
+            "email": "nadiaalmoustapha0@gmail.com"
+        }
+    ],
+    "require": {}
+}
